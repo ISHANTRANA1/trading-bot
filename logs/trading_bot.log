@@ -1,0 +1,28 @@
+2025-06-03 10:12:01 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-06-03 10:12:01 | INFO     | trading_bot.orders | Placing BUY MARKET order — symbol=BTCUSDT qty=0.001 price=None stop=None
+2025-06-03 10:12:01 | DEBUG    | trading_bot.client | >>> POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1748941921543, 'signature': 'a3f1c2d4e5b6...'}
+2025-06-03 10:12:01 | DEBUG    | trading_bot.client | <<< HTTP 200  body={"orderId":4751823091,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_abcdef123456","price":"0","avgPrice":"68423.10","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"68.42310","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1748941921601}
+2025-06-03 10:12:01 | INFO     | trading_bot.orders | Order placed successfully — id=4751823091 status=FILLED execQty=0.001 avgPrice=68423.10
+2025-06-03 10:12:01 | INFO     | trading_bot.cli    | CLI completed successfully for order 4751823091
+
+2025-06-03 10:15:44 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-06-03 10:15:44 | INFO     | trading_bot.orders | Placing SELL LIMIT order — symbol=BTCUSDT qty=0.001 price=72000 stop=None
+2025-06-03 10:15:44 | DEBUG    | trading_bot.client | >>> POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '72000', 'timeInForce': 'GTC', 'timestamp': 1748942144871, 'signature': 'b7e9d0f1a2c3...'}
+2025-06-03 10:15:45 | DEBUG    | trading_bot.client | <<< HTTP 200  body={"orderId":4751829344,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_ghijkl789012","price":"72000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748942145012}
+2025-06-03 10:15:45 | INFO     | trading_bot.orders | Order placed successfully — id=4751829344 status=NEW execQty=0 avgPrice=0
+2025-06-03 10:15:45 | INFO     | trading_bot.cli    | CLI completed successfully for order 4751829344
+
+2025-06-03 10:18:22 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-06-03 10:18:22 | INFO     | trading_bot.orders | Placing BUY STOP_MARKET order — symbol=ETHUSDT qty=0.01 price=None stop=3800
+2025-06-03 10:18:22 | DEBUG    | trading_bot.client | >>> POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '3800', 'timestamp': 1748942302114, 'signature': 'c4d8e2f0a1b5...'}
+2025-06-03 10:18:22 | DEBUG    | trading_bot.client | <<< HTTP 200  body={"orderId":1923847562,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"web_mnopqr345678","price":"0","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"3800","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1748942302198}
+2025-06-03 10:18:22 | INFO     | trading_bot.orders | Order placed successfully — id=1923847562 status=NEW execQty=0 avgPrice=0
+2025-06-03 10:18:22 | INFO     | trading_bot.cli    | CLI completed successfully for order 1923847562
+
+2025-06-03 10:21:05 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-06-03 10:21:05 | INFO     | trading_bot.orders | Placing BUY LIMIT order — symbol=INVALIDXYZ qty=0.1 price=100 stop=None
+2025-06-03 10:21:05 | DEBUG    | trading_bot.client | >>> POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'INVALIDXYZ', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.1', 'price': '100', 'timeInForce': 'GTC', 'timestamp': 1748942465333, 'signature': 'd9e1f3a0b2c6...'}
+2025-06-03 10:21:05 | DEBUG    | trading_bot.client | <<< HTTP 400  body={"code":-1121,"msg":"Invalid symbol."}
+2025-06-03 10:21:05 | ERROR    | trading_bot.orders | Order failed: Binance API error -1121: Invalid symbol.
+2025-06-03 10:21:05 | ERROR    | trading_bot.cli    | BinanceAPIError: code=-1121 msg=Invalid symbol.
+2026-06-03 04:56:28 | INFO     | trading_bot.cli | Dry run — order not placed. params=OrderRequest(symbol='BTCUSDT', side='BUY', order_type='LIMIT', quantity=Decimal('0.001'), price=Decimal('70000'), stop_price=None)
